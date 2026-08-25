@@ -1,6 +1,9 @@
 # SaladVault — Website
 
-Marketing website for [SaladVault](https://saladvault.app), the Zero-Knowledge password manager with Dual-Lock protocol.
+> ⏸️ **En pause / Paused (2026-08-25).** SaladVault est devenu un projet **100 % gratuit, communautaire et auto-hébergé** — sans abonnement ni offre commerciale. Ce site vitrine n'est donc plus déployé ni maintenu pour le moment ; le code reste disponible pour une éventuelle reprise.
+> SaladVault is now a **free, community-driven, self-hosted** project (no subscription, no commercial offer). This marketing site is not deployed or maintained for now; the code is kept for a possible future revival.
+
+Marketing website for [SaladVault](https://github.com/salad-vault), the Zero-Knowledge password manager with Dual-Lock protocol.
 
 Built with **Nuxt 4** as a fully static site (SSG), optimized for SEO and performance.
 
