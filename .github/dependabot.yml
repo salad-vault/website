@@ -1,0 +1,15 @@
+version: 2
+updates:
+  # npm dependencies (Nuxt 4 SSG site; pnpm lockfile supported by the npm ecosystem)
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+
+  # GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
